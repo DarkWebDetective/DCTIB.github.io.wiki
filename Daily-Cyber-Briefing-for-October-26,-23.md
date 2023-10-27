@@ -1,9 +1,5 @@
 # In this episode:
-
--Unravel the enigma behind the sudden decline in detected Cisco IOS XE vulnerabilities.
--Witness the cunning strategies of dark web denizens capitalizing on recent CVE publications.
--Encounter Rhysida, the self-destructing ransomware wreaking havoc on Brazil's PIX payment system.
--Chart the meteoric rise of ransomware attacks in 2023, with new players like RansomedVC joining the chaos.
+Dive into the cyber underworld in our latest expose, where relentless digital threats reshape security norms. From the audacious SIM swappers collaborating with high-stakes ransomware gangs to the pioneering iLeakage attack compromising personal data through Apple Safari, no digital stone is left unturned. We'll also unravel the insidious IMAPLoader malware, a new weapon in the notorious Tortoiseshell group's arsenal. 
 
 Arm yourself with knowledge and join us at the vanguard of digital defense. 
 Subscribe for a front-row seat to the ongoing battle in the binary world of zeros and ones. 
@@ -12,10 +8,13 @@ Subscribe for a front-row seat to the ongoing battle in the binary world of zero
 # 🔗LINKS
 
 # Threat Landscape Overview:
+
 https://www.darkreading.com/threat-intelligence/complex-spy-platform-stripedfly-bites-1m-victims-disguised-as-a-cryptominer
+
 https://thehackernews.com/2023/10/iranian-group-tortoiseshell-launches.html
 
 # Vulnerabilities:
+
 https://www.bleepingcomputer.com/news/security/new-ileakage-attack-steals-emails-passwords-from-apple-safari/
 
 
