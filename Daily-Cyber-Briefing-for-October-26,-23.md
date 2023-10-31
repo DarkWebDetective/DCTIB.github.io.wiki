@@ -22,7 +22,3 @@ https://www.bleepingcomputer.com/news/security/new-ileakage-attack-steals-emails
 https://www.404media.co/sim-swappers-are-working-directly-with-ransomware-gangs-now/
 
 
-⌛TIMESTAMPS
-[00:00]-[02:13] - Threat Lanscape Overview
-[02:14]-[04:46] - Vulnerabilities
-[04:47]-[07:52] - Ransomware
