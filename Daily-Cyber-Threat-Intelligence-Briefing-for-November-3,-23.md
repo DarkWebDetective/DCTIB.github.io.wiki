@@ -10,16 +10,18 @@ Subscribe for a front-row seat to the ongoing battle in the binary world of zero
 
 # Threat Landscape Overview:
 
-https://www.bleepingcomputer.com/news/security/mozi-malware-botnet-goes-dark-after-mysterious-use-of-kill-switch/
+https://www.darkreading.com/remote-workforce/okta-employee-data-exposed-third-party-vendor
 
-https://thehackernews.com/2023/11/irans-muddywater-targets-israel-in-new.html
+https://www.bleepingcomputer.com/news/security/new-macos-kandykorn-malware-targets-cryptocurrency-engineers/
+
+https://krebsonsecurity.com/2023/11/russian-reshipping-service-swat-usa-drop-exposed/
+
+https://www.darkreading.com/endpoint/upgraded-kazuar-backdoor-offers-stealthy-power
 
 # Vulnerabilities:
 
-https://thehackernews.com/2023/11/researchers-find-34-windows-drivers.html
+https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2023-36022
 
 # Ransomware:
 
-https://thehackernews.com/2023/11/hellokitty-ransomware-group-exploiting.html
-
-https://securityaffairs.com/153431/cyber-crime/boeing-confirms-lockbit-cyber-attack.html
+https://securityaffairs.com/153486/data-breach/clop-group-us-federal-employees.html
