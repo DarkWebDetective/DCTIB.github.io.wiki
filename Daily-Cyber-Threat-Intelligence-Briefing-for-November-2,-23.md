@@ -1,6 +1,7 @@
 # In this episode:
 
-
+We'll kick off with the surprising silence of the Mozi malware botnet—a digital dominator that's suddenly gone dark. Was it the work of the botnet's creators or a law enforcement takedown? We'll dissect the mysterious case of the disappearing DDoS attacks. 
+Then, we're shifting gears to the HelloKitty ransomware gang who's been playing a dangerous game of cat and mouse, exploiting vulnerabilities in Apache ActiveMQ. With thousands of systems at risk, we'll explore what this means for the future of cybersecurity.
 
 Arm yourself with knowledge and join us at the vanguard of digital defense. 
 Subscribe for a front-row seat to the ongoing battle in the binary world of zeros and ones. 
