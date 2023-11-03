@@ -16,8 +16,6 @@ https://thehackernews.com/2023/11/irans-muddywater-targets-israel-in-new.html
 
 # Vulnerabilities:
 
-https://securityaffairs.com/153454/hacking/apache-activemq-cve-2023-46604-hellokitty-ransomare.html
-
 https://thehackernews.com/2023/11/researchers-find-34-windows-drivers.html
 
 # Ransomware:
