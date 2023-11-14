@@ -1,6 +1,6 @@
 # In this episode:
 
-We explore Signal finally getting rid of phone numbers as an identifier and replacing them with public usernames. In other news we go over the vulnerability in Royal Mails website and in the ransomware report we cover Farnetwork who snitches on himself.
+We explore the Ducktail Malware, the DP World Cyber attack and Lockbit takes credit for yet another breach, this time its the ICBC.
 
 Arm yourself with knowledge and join us at the vanguard of digital defense. 
 Subscribe for a front-row seat to the ongoing battle in the binary world of zeros and ones. 
