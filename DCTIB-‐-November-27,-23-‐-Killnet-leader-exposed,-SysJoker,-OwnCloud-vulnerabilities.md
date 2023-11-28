@@ -13,12 +13,10 @@ Subscribe for a front-row seat to the ongoing battle in the binary world of zero
 
 https://www.theregister.com/2023/11/27/leader_of_prorussia_ddos_crew/
 
-https://www.securityweek.com/fidelity-national-financial-takes-down-systems-following-cyberattack/
 
 https://www.bleepingcomputer.com/news/security/new-rust-based-sysjoker-backdoor-linked-to-hamas-hackers/
 
 https://www.securityweek.com/hackers-hijack-industrial-control-system-at-us-water-utility/
-
 
 
 
