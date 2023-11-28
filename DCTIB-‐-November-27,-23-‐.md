@@ -1,6 +1,7 @@
 # In this episode:
 
-We delve into a Dark Gate and Pikabot following in footsteps of Qakbot, Lumma stealer using trig to root out the analyst, and VX-underground being framed.
+
+
 
 Arm yourself with knowledge and join us at the vanguard of digital defense. 
 Subscribe for a front-row seat to the ongoing battle in the binary world of zeros and ones. 
