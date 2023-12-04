@@ -1,6 +1,6 @@
 # In this episode:
 
-Okta reveals that the October hack had a much bigger impact, Identity service gets hijacked to steal americans credentials, and Qilin ransoms Yanfeng.
+We have a new agent on the block, Agent Racoon. We also cover 2 new apple Zero days which have been used to hack victims devices. 
 
 Arm yourself with knowledge and join us at the vanguard of digital defense. 
 Subscribe for a front-row seat to the ongoing battle in the binary world of zeros and ones. 
